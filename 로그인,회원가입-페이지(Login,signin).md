@@ -199,7 +199,8 @@
 <details>
 <summary>image</summary>
 
-![image](https://github.com/ojungk/ALCOHOLIC/assets/166587746/13d64fdc-cf4f-4a02-9bcf-5e10587d82f4)
+![image](https://github.com/ojungk/ALCOHOLIC/assets/166587746/8d023d81-17af-47af-ab31-e456c8525f4d)
+
 
 </details>
 
@@ -500,6 +501,7 @@
 <details>
 <summary>image</summary>
 
-![image](https://github.com/ojungk/ALCOHOLIC/assets/166587746/e5db5d39-fef2-4208-ab66-a45b13cb06b2)
+![image](https://github.com/ojungk/ALCOHOLIC/assets/166587746/655b5762-f8a8-4d13-a2f6-a4732a8317a5)
+
 
 </details>
